@@ -24,9 +24,9 @@ import anandamExoticaLothalImg from "../assets/Anandam Exotica Lothal A Gated Pl
 import buyPlotsInGujaratImg from "../assets/Buy Plots in Gujarat A Practical Guide to Long-Term Investment and Weekend Home Land.png";
 import plotsInLothalResidentialImg from "../assets/Plots in Lothal Discover Residential Land Opportunities in Gujarat's Emerging Growth Region.png";
 import dholeraSIRInvestmentPlotsGuideImg from "../assets/Dholera SIR Investment Plots Understanding the Future of Real Estate Investment in Gujarat.png";
-import gatedCommunityPlotsGujaratImg from "../assets/Gated Community Plots Gujarat Why Security Privacy and Shared Amenities Are Redefining Residential Land Investment.png";
-import lothalDholeraCorridorConnectivityImg from "../assets/Lothal-Dholera Corridor Connectivity How Infrastructure is Reshaping Gujarat's Real Estate Landscape.png";
-import buyPlotsGujaratCompleteGuideImg from "../assets/Buy Plots in Gujarat Complete Property Guide.png";
+import gatedCommunityPlotsGujaratImg from "../assets/Anandam Exotica Lothal A Gated Plotted Community With Clear Titles in Gujarat's Growth Corridor.png";
+import lothalDholeraCorridorConnectivityImg from "../assets/Plots in Lothal Why the Lothal-Dholera Corridor is Emerging as Gujarat's Next Real Estate Destination.png";
+import buyPlotsGujaratCompleteGuideImg from "../assets/Buy Plots in Gujarat A Practical Guide to Long-Term Investment and Weekend Home Land.png";
 import { useCallModal } from "../context/CallModalContext";
 
 const CallNowBtn = () => {

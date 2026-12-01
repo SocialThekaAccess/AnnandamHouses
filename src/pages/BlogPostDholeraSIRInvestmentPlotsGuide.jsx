@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "./PageShell.css";
 import "./BlogPostPage.css";
-import featuredImg from "../assets/Dholera SIR Smart City Investment_ Understanding Dholera SIR Investment Plots and Dholera Smart City Plots.png";
+import featuredImg from "../assets/Dholera SIR Investment Plots Understanding the Future of Real Estate Investment in Gujarat.png";
 
 export default function BlogPostDholeraSIRInvestmentPlotsGuide() {
   const navigate = useNavigate();

@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "./PageShell.css";
 import "./BlogPostPage.css";
-import featuredImg from "../assets/Community-Led Amenities.png";
+import featuredImg from "../assets/Anandam Exotica Lothal A Gated Plotted Community With Clear Titles in Gujarat's Growth Corridor.png";
 
 export default function BlogPostGatedCommunityPlotsGujarat() {
   const navigate = useNavigate();
