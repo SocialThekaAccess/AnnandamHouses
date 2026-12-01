@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "./PageShell.css";
 import "./BlogPostPage.css";
-import featuredImg from "../assets/Buy Plots in Gujarat A Practical Guide to Long-Term Investment and Weekend Home Land.png";
+import featuredImg from "../assets/BuyPlotsGujaratCompleteGuide.png";
 
 export default function BlogPostBuyPlotsGujaratCompleteGuide() {
   const navigate = useNavigate();

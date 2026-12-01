@@ -26,7 +26,7 @@ import plotsInLothalResidentialImg from "../assets/PlotsInLothalResidentialLand.
 import dholeraSIRInvestmentPlotsGuideImg from "../assets/Dholera SIR Investment Plots Understanding the Future of Real Estate Investment in Gujarat.png";
 import gatedCommunityPlotsGujaratImg from "../assets/GatedCommunityPlotsGujaratNew.png";
 import lothalDholeraCorridorConnectivityImg from "../assets/LothalDholeraCorridorPlotsInfrastructure.png";
-import buyPlotsGujaratCompleteGuideImg from "../assets/Buy Plots in Gujarat A Practical Guide to Long-Term Investment and Weekend Home Land.png";
+import buyPlotsGujaratCompleteGuideImg from "../assets/BuyPlotsGujaratCompleteGuide.png";
 import { useCallModal } from "../context/CallModalContext";
 
 const CallNowBtn = () => {
