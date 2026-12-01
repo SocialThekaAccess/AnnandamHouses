@@ -108,7 +108,7 @@ export default function BlogPostPlottedDevelopmentGuide() {
                   East-facing plots catch morning sun and stay cooler through the afternoon. West-facing plots take the harsh evening heat and may need extra shading or insulation. North-facing plots receive soft, even light. South-facing plots can work well with proper ventilation and shade.
                 </p>
                 <p>
-                  Many families also consider Vastu preferences. If that matters to you, check them early, because it influences which plots you should shortlist. Don't let any one factor dominate, though. A well-designed home can work on almost any orientation, but a plot with poor access or unclear paperwork cannot be fixed by design.
+                  Many families also consider Vastu preferences. If that matters to you, check them early, because it influences which plots you should shortlist. Don't let any one factor dominate, though. A well-designed home can work on almost any orientation, but a plot with <a href="https://anandamproperties.com/blog/clear-title-plots">poor access or unclear paperwork</a> cannot be fixed by design.
                 </p>
 
                 <h2>Step Three: Study the Phasing Schedule</h2>
@@ -162,7 +162,7 @@ export default function BlogPostPlottedDevelopmentGuide() {
 
                 <h2>Applying the Same Lens to Dholera</h2>
                 <p>
-                  The skills above apply even more strongly when you look at emerging regions, where marketing can run ahead of ground reality. Dholera in Ahmedabad district is a good example. It was designated as a Special Investment Region and is often described as a planned greenfield smart city on the Delhi–Mumbai Industrial Corridor.
+                  The skills above apply even more strongly when you look at emerging regions, where marketing can run ahead of ground reality. <a href="https://anandamproperties.com/our-projects">Dholera</a> in Ahmedabad district is a good example. It was designated as a Special Investment Region and is often described as a planned greenfield smart city on the Delhi–Mumbai Industrial Corridor.
                 </p>
                 <p>
                   Interest in plots near Dholera SIR has grown as infrastructure and industrial announcements have drawn attention. Buyers considering them should do three extra things.

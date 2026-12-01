@@ -367,15 +367,15 @@ export default function BlogPostMicroLocation() {
                 <p>The quality of an individual plot still matters.</p>
 
                 <p>
-                  Two properties can be located near the same infrastructure and have very different access, frontage, surroundings and practical usability. That is why buyers looking at plots near Dholera SIR should compare micro-locations rather than choosing purely on the basis of a broad area name.
+                  Two properties can be located near the same infrastructure and have very different access, frontage, surroundings and practical usability. That is why buyers looking at <a href="https://anandamproperties.com/blog/dholera-sir-investment-plots">plots near Dholera SIR</a> should compare micro-locations rather than choosing purely on the basis of a broad area name.
                 </p>
 
                 <p>
-                  Anandam Properties focuses on thoughtfully planned residential plots in the DholeraΓÇôLothal corridor, with an emphasis on clear guidance, documentation support and planned development.
+                  <a href="https://anandamproperties.com/about-us">Anandam Properties</a> focuses on thoughtfully planned residential plots in the DholeraΓÇôLothal corridor, with an emphasis on clear guidance, documentation support and planned development.
                 </p>
 
                 <p>
-                  Before making a decision, visit the site, compare individual options and ask precise questions.
+                  Before making a decision, <a href="https://anandamproperties.com/contact-us">visit the site</a>, compare individual options and ask precise questions.
                 </p>
 
                 <p>

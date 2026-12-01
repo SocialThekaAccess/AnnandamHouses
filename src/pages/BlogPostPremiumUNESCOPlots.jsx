@@ -313,7 +313,7 @@ export default function BlogPostPremiumUNESCOPlots() {
 
                 <h2>Anandam Exotica Near the LothalΓÇôDholera Growth Corridor</h2>
                 <p>
-                  Anandam Exotica is presented as a planned residential plotting destination connected to Lothal and Dholera.
+                  <a href="https://anandamproperties.com/our-projects">Anandam Exotica</a> is presented as a planned residential plotting destination connected to Lothal and Dholera.
                 </p>
 
                 <p>
@@ -365,7 +365,7 @@ export default function BlogPostPremiumUNESCOPlots() {
 
                 <p>Some want future residential land.</p>
 
-                <p>Some want to create a family asset.</p>
+                <p>Some want to <a href="https://anandamproperties.com/blog/buy-plots-in-gujarat">create a family asset</a>.</p>
 
                 <p>
                   Others want exposure to developing infrastructure corridors.
@@ -506,7 +506,7 @@ export default function BlogPostPremiumUNESCOPlots() {
 
                 <p>Verify the property.</p>
 
-                <p>Visit the site.</p>
+                <p><a href="https://anandamproperties.com/contact-us">Visit the site</a>.</p>
 
                 <p>
                   And invest according to your own long-term financial plan.
