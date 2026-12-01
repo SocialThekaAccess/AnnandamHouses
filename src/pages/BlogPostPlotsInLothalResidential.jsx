@@ -2,7 +2,7 @@ import { useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "./PageShell.css";
 import "./BlogPostPage.css";
-import featuredImg from "../assets/Plots in Lothal Why the Lothal-Dholera Corridor is the Next Growth Hub.png";
+import featuredImg from "../assets/Plots in Lothal Discover Residential Land Opportunities in Gujarat's Emerging Growth Region.png";
 
 export default function BlogPostPlotsInLothalResidential() {
   const navigate = useNavigate();
