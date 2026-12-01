@@ -47,7 +47,7 @@ export default function BlogPostDholeraExpresswayPropertyInvestment() {
 
                 <div className="blog-post__content">
                   
-                  <p>In real estate, the oldest saying is also the most reliable: location, location, location. But location is not just a point on a map. It is a measure of how easily people, goods and services can reach a place. That is why roads, airports and industrial corridors are often the first signals experienced land buyers watch. In Gujarat, one road in particular has changed how many people think about land south of Ahmedabad. The Ahmedabad Dholera Expressway has turned a distant region into a place you can reach in under an hour.</p>
+                  <p>In real estate, the oldest saying is also the most reliable: location, location, location. But location is not just a point on a map. It is a measure of how easily people, goods and services can reach a place. That is why roads, airports and industrial corridors are often the first signals experienced land buyers watch. In Gujarat, one road in particular has changed how many people think about <a href="https://anandamproperties.com/blog/buy-plots-in-gujarat">land south of Ahmedabad</a>. The Ahmedabad Dholera Expressway has turned a distant region into a place you can reach in under an hour.</p>
 
                   <p>This guide explains the logic behind Dholera expressway property investment, how the airport and the wider Delhi Mumbai Industrial Corridor fit in, what to know about plots near Dholera international airport and Lothal Dholera corridor plots, and how to judge connectivity claims honestly.</p>
 
@@ -95,7 +95,7 @@ export default function BlogPostDholeraExpresswayPropertyInvestment() {
                     <li><strong>Hospitality and services:</strong> Airports typically attract hotels, logistics providers, offices and service businesses.</li>
                   </ul>
 
-                  <p>Buyers should also understand the downsides. Airport zones can have height restrictions, noise considerations and land-use controls, and some areas close to flight paths may not suit residential use. Check the zoning and any restrictions before buying a plot that is marketed as being near the airport.</p>
+                  <p>Buyers should also understand the downsides. Airport zones can have height restrictions, noise considerations and land-use controls, and some areas close to flight paths may not suit residential use. Check the zoning and any restrictions before <a href="https://anandamproperties.com/contact-us">buying a plot</a> that is marketed as being near the airport.</p>
 
                   <h2>The Bigger Canvas: Delhi Mumbai Industrial Corridor Real Estate</h2>
                   <p>Dholera sits within the Delhi Mumbai Industrial Corridor (DMIC), a large, government-backed programme to build industrial regions, smart cities, logistics hubs and freight connectivity between India's capital and its financial centre. The corridor passes through several states, and Gujarat is one of the key participants. Delhi Mumbai industrial corridor real estate is a broad theme that includes industrial parks, warehousing, housing, commercial space and land around new nodes.</p>
@@ -178,7 +178,7 @@ export default function BlogPostDholeraExpresswayPropertyInvestment() {
                   <h2>Final Thoughts</h2>
                   <p>The Ahmedabad Dholera Expressway, the upcoming airport and the DMIC framework together make a compelling infrastructure story. But a compelling story is not the same as a safe investment. Sound Dholera expressway property investment depends on measuring real access, checking approvals, understanding timelines and keeping a realistic holding period. If you are considering plots near Dholera international airport, Delhi Mumbai industrial corridor real estate or Lothal Dholera corridor plots, anchor your decision in documents and site visits rather than headlines.</p>
 
-                  <p>Anandam Properties works with buyers interested in premium plots in the Lothal and Dholera region of Gujarat and can arrange site visits so you can test the connectivity first-hand.</p>
+                  <p><a href="https://anandamproperties.com/our-projects">Anandam Properties</a> works with buyers interested in premium plots in the Lothal and Dholera region of Gujarat and can arrange site visits so you can test the connectivity first-hand.</p>
 
                 </div>
 

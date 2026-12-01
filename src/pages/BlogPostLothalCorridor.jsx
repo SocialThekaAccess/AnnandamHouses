@@ -67,7 +67,7 @@ export default function BlogPostLothalCorridor() {
                 </p>
 
                 <p>
-                  This is precisely why many buyers are now exploring plots in Lothal as part of a long-term investment strategy. Rather than focusing only on established investment pockets, informed buyers are identifying locations that are expected to benefit from future development over the coming decade.
+                  This is precisely why many buyers are now exploring plots in Lothal as part of a <a href="https://anandamproperties.com/blog/buy-plots-in-gujarat">long-term investment strategy</a>. Rather than focusing only on established investment pockets, informed buyers are identifying locations that are expected to benefit from future development over the coming decade.
                 </p>
 
                 <p>Let us understand why the Lothal-Dholera corridor is becoming one of Gujarat's most promising real estate destinations.</p>
@@ -225,7 +225,7 @@ export default function BlogPostLothalCorridor() {
 
                 <p>They also consider the overall living experience.</p>
 
-                <p>Well-planned plotted developments typically include:</p>
+                <p>Well-planned <a href="https://anandamproperties.com/our-projects">plotted developments</a> typically include:</p>
                 <ul>
                   <li>Wide internal roads</li>
                   <li>Green spaces</li>
@@ -262,7 +262,7 @@ export default function BlogPostLothalCorridor() {
                 <h2>Choosing the Right Developer</h2>
                 <p>No matter how promising a location appears, selecting the right developer remains equally important.</p>
 
-                <p>Buyers should always verify:</p>
+                <p>Buyers should always <a href="https://anandamproperties.com/contact-us">verify</a>:</p>
                 <ul>
                   <li>Land title</li>
                   <li>Government approvals</li>

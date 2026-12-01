@@ -66,7 +66,7 @@ export default function BlogPostClearTitlePlots() {
                   Many buyers prefer plots because they provide direct ownership of land, flexibility for future construction and the possibility of holding the asset over a long period.
                 </p>
 
-                <p>But land investment also requires careful verification.</p>
+                <p>But <a href="https://anandamproperties.com/blog/buy-plots-in-gujarat">land investment</a> also requires careful verification.</p>
 
                 <p>
                   Unlike buying a finished apartment in an established community, purchasing a plot involves questions about title, access, survey details, approvals, registration and future development.
@@ -136,7 +136,7 @@ export default function BlogPostClearTitlePlots() {
 
                 <h2>Anandam's Approach to Documentation</h2>
                 <p>
-                  Anandam Properties describes its plotting offering as title-clear, registry-ready and available with documentation assistance.
+                  <a href="https://anandamproperties.com/about-us">Anandam Properties</a> describes its plotting offering as title-clear, registry-ready and available with documentation assistance.
                 </p>
 
                 <p>
@@ -412,7 +412,7 @@ export default function BlogPostClearTitlePlots() {
 
                 <h2>Anandam Exotica and Clear Title Residential Plots Gujarat</h2>
                 <p>
-                  Anandam Exotica is marketed as a planned residential plotting destination serving buyers interested in the DholeraΓÇôLothal corridor.
+                  <a href="https://anandamproperties.com/our-projects">Anandam Exotica</a> is marketed as a planned residential plotting destination serving buyers interested in the DholeraΓÇôLothal corridor.
                 </p>
 
                 <p>

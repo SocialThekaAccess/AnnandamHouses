@@ -287,7 +287,7 @@ export default function BlogPostDMICRealEstate() {
                 <p>Growth potential should never overshadow legal clarity.</p>
 
                 <p>
-                  For people researching clear title residential plots Gujarat, title verification should happen before finalising an investment.
+                  For people researching clear title residential plots Gujarat, title verification should happen before <a href="https://anandamproperties.com/contact-us">finalising an investment</a>.
                 </p>
 
                 <p>
@@ -306,7 +306,7 @@ export default function BlogPostDMICRealEstate() {
 
                 <h2>Anandam Exotica as a Residential Plotting Option</h2>
                 <p>
-                  Anandam Exotica is positioned by Anandam Properties as a planned residential plotting destination in the DholeraΓÇôLothal corridor.
+                  <a href="https://anandamproperties.com/our-projects">Anandam Exotica</a> is positioned by Anandam Properties as a planned residential plotting destination in the DholeraΓÇôLothal corridor.
                 </p>
 
                 <p>
@@ -355,7 +355,7 @@ export default function BlogPostDMICRealEstate() {
                   However, buyers should review the complete journey from Ahmedabad to the site rather than relying on approximate promotional distances.
                 </p>
 
-                <p>A site visit is essential.</p>
+                <p>A <a href="https://anandamproperties.com/contact-us">site visit</a> is essential.</p>
 
                 <h2>Dholera Smart City Plots vs Surrounding Plots</h2>
                 <p>

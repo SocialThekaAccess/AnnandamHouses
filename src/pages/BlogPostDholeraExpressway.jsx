@@ -126,7 +126,7 @@ export default function BlogPostDholeraExpressway() {
 
                 <h2>Anandam Exotica and the DholeraΓÇôLothal Corridor</h2>
                 <p>
-                  Anandam Properties describes Anandam Exotica as a residential plotting destination positioned around the Dholera and Lothal growth corridor.
+                  <a href="https://anandamproperties.com/about-us">Anandam Properties</a> describes Anandam Exotica as a residential plotting destination positioned around the Dholera and Lothal growth corridor.
                 </p>
 
                 <p>
@@ -234,7 +234,7 @@ export default function BlogPostDholeraExpressway() {
                 </p>
 
                 <p>
-                  Before purchasing any residential plot, buyers should review relevant documentation with appropriate legal professionals.
+                  Before purchasing any residential plot, buyers should <a href="https://anandamproperties.com/contact-us">review relevant documentation</a> with appropriate legal professionals.
                 </p>
 
                 <p>Important checks can include:</p>
@@ -373,7 +373,7 @@ export default function BlogPostDholeraExpressway() {
                 </p>
 
                 <p>
-                  These include the expressway, Dholera SIR, DMIC, the planned international airport and the National Maritime Heritage Complex at Lothal.
+                  These include the expressway, Dholera SIR, DMIC, the planned international airport and the <a href="https://anandamproperties.com/blog/premium-unesco-plots">National Maritime Heritage Complex at Lothal</a>.
                 </p>
 
                 <p>

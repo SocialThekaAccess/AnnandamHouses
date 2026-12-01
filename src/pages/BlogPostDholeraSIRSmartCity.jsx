@@ -63,7 +63,7 @@ export default function BlogPostDholeraSIRSmartCity() {
                 </p>
 
                 <p>
-                  Among these projects, Dholera has become one of Gujarat's most discussed emerging development regions.
+                  Among these projects, Dholera has become one of <a href="https://anandamproperties.com/blog/buy-plots-in-gujarat">Gujarat's most discussed</a> emerging development regions.
                 </p>
 
                 <p>
@@ -258,7 +258,7 @@ export default function BlogPostDholeraSIRSmartCity() {
                 </p>
 
                 <p>
-                  Anandam Properties states that its plotting offering is title-clear, registry-ready and supported by documentation assistance.
+                  <a href="https://anandamproperties.com/about-us">Anandam Properties</a> states that its plotting offering is title-clear, registry-ready and supported by documentation assistance.
                 </p>
 
                 <p>
@@ -299,7 +299,7 @@ export default function BlogPostDholeraSIRSmartCity() {
 
                 <h2>Anandam Exotica</h2>
                 <p>
-                  Anandam Exotica is presented by Anandam Properties as a residential plotting project connected with the DholeraΓÇôLothal corridor.
+                  <a href="https://anandamproperties.com/our-projects">Anandam Exotica</a> is presented by Anandam Properties as a residential plotting project connected with the DholeraΓÇôLothal corridor.
                 </p>
 
                 <p>
