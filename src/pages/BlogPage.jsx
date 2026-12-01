@@ -25,7 +25,7 @@ import buyPlotsInGujaratImg from "../assets/Buy Plots in Gujarat A Practical Gui
 import plotsInLothalResidentialImg from "../assets/PlotsInLothalResidentialLand.png";
 import dholeraSIRInvestmentPlotsGuideImg from "../assets/Dholera SIR Investment Plots Understanding the Future of Real Estate Investment in Gujarat.png";
 import gatedCommunityPlotsGujaratImg from "../assets/GatedCommunityPlotsGujaratNew.png";
-import lothalDholeraCorridorConnectivityImg from "../assets/Plots in Lothal Why the Lothal-Dholera Corridor is Emerging as Gujarat's Next Real Estate Destination.png";
+import lothalDholeraCorridorConnectivityImg from "../assets/LothalDholeraCorridorPlotsInfrastructure.png";
 import buyPlotsGujaratCompleteGuideImg from "../assets/Buy Plots in Gujarat A Practical Guide to Long-Term Investment and Weekend Home Land.png";
 import { useCallModal } from "../context/CallModalContext";
 
