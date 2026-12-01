@@ -143,10 +143,10 @@ export default function BlogPostWeekendHomeGuide() {
 
                 <h2>More Than a Weekend Retreat: The Investment Angle</h2>
                 <p>
-                  While lifestyle is the main attraction, many buyers also see a plot as a long-term investment. Gujarat's industrial push, expanding expressways and planned smart-city projects are shaping land demand across the state. If you want to buy plots in Gujarat, it helps to think in two layers: the place you will enjoy now and the places that could grow over the next decade.
+                  While lifestyle is the main attraction, many buyers also see a plot as a long-term investment. Gujarat's industrial push, expanding expressways and planned smart-city projects are shaping land demand across the state. If you want to <a href="https://anandamproperties.com/blog/buy-plots-in-gujarat">buy plots in Gujarat</a>, it helps to think in two layers: the place you will enjoy now and the places that could grow over the next decade.
                 </p>
                 <p>
-                  For instance, some buyers pair a weekend plot close to Ahmedabad with a longer-horizon investment in emerging corridors. Interest in plots near Dholera international airport has grown because the region is tied to the Dholera Special Investment Region and its connectivity plans. Spreading your purchase across a lifestyle plot and a growth plot can balance enjoyment with appreciation potential. As with any investment, returns are never guaranteed, so research each location and avoid stretching your budget.
+                  For instance, some buyers pair a weekend plot close to Ahmedabad with a longer-horizon investment in emerging corridors. Interest in plots near Dholera international airport has grown because the region is tied to the <a href="https://anandamproperties.com/blog/dholera-sir-smart-city-investment">Dholera Special Investment Region</a> and its connectivity plans. Spreading your purchase across a lifestyle plot and a growth plot can balance enjoyment with appreciation potential. As with any investment, returns are never guaranteed, so research each location and avoid stretching your budget.
                 </p>
 
                 <h2>Common Mistakes First-Time Plot Buyers Make</h2>

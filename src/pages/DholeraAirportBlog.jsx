@@ -167,7 +167,7 @@ export default function DholeraAirportBlog() {
                     Anandam Properties offers <strong>Anandam Exotica</strong>, a gated plot project positioned near the Lothal heritage site and the Dholera SIR region. Plot sizes range from 60 to 106 square metres, giving buyers flexibility whether they are starting small or looking for a larger holding. The developer highlights clear titles, ready infrastructure and transparent guidance as core strengths.
                   </p>
                   <p>
-                    The project's location near Lothal, a well-known ancient Harappan-era site, adds a cultural dimension that appeals to buyers who value heritage and tourism potential. Together with its position within Gujarat's growth corridor, it is designed for people looking for long-term value rather than quick speculation. To see available plot sizes and arrange a visit, explore the Anandam Properties Website.
+                    The project's location near Lothal, a well-known ancient Harappan-era site, adds a cultural dimension that appeals to buyers who value heritage and tourism potential. Together with its position within Gujarat's growth corridor, it is designed for people looking for long-term value rather than quick speculation. To see available plot sizes and arrange a visit, explore the <a href="https://anandamproperties.com/our-projects">Anandam Properties Website</a>.
                   </p>
 
                   <h2>Smart Buying Checklist</h2>
@@ -193,10 +193,10 @@ export default function DholeraAirportBlog() {
 
                   <h2>Final Thoughts</h2>
                   <p>
-                    <strong>Plots near Dholera international airport</strong> attract attention because they sit at the intersection of planning, connectivity and long-term growth potential. Whether you are a first-time buyer, an NRI seeking a managed asset or a family dreaming of a weekend home, the same principles apply: verify documents, visit the site, understand the rules and keep realistic expectations. Combine careful research with a trustworthy developer, and your decision to <strong>buy plots in Gujarat</strong> will rest on solid ground.
+                    <strong>Plots near Dholera international airport</strong> attract attention because they sit at the intersection of planning, connectivity and long-term growth potential. Whether you are a first-time buyer, an NRI seeking a managed asset or a family dreaming of a weekend home, the same principles apply: verify documents, visit the site, understand the rules and keep realistic expectations. Combine careful research with a trustworthy developer, and your decision to <strong><a href="https://anandamproperties.com/blog/buy-plots-in-gujarat">buy plots in Gujarat</a></strong> will rest on solid ground.
                   </p>
                   <p>
-                    Ready to explore options? Visit the Anandam Properties website and request a <strong>free site visit</strong> with the team.
+                    Ready to explore options? Visit the <a href="https://anandamproperties.com/contact-us">Anandam Properties website</a> and request a <strong>free site visit</strong> with the team.
                   </p>
 
                 </div>

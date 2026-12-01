@@ -111,7 +111,7 @@ export default function BlogPostWeekendHome() {
                   This is also where gated community plots Gujarat buyers are increasingly choosing come in. A gated layout adds security for a property you won't be at every week, keeps the community cohesive, and tends to hold resale value better than an isolated plot sitting alone in an open field. For a weekend home specifically, security matters even more than for a primary residence, since nobody's watching the property most of the year.
                 </p>
                 <p>
-                  Anandam Exotica Lothal has been built around exactly this model ΓÇö a gated, plotted layout designed for people who want land that's ready to enjoy now and easy to build on later, without managing infrastructure themselves.
+                  Anandam Exotica Lothal has been built around exactly this model ΓÇö a gated, plotted layout designed for people who want land that's ready to enjoy now and easy to build on later, without managing infrastructure themselves. <a href="https://anandamproperties.com/our-projects">Learn more about the project</a>.
                 </p>
 
                 <div className="blog-post__cta-box">
@@ -141,7 +141,7 @@ export default function BlogPostWeekendHome() {
                   This dual purpose is part of why Lothal real estate investment has picked up pace recently. Buyers aren't asked to choose between enjoying the property and profiting from it ΓÇö the same plot can reasonably do both, provided the documentation and location fundamentals are sound.
                 </p>
                 <p>
-                  For investors thinking purely in financial terms, Dholera SIR investment plots and the broader Dholera SIR smart city investment story remain the headline reason to look at this belt. But for families, the weekend-home angle adds a second, more personal reason to buy plots in Gujarat here rather than parking money in a market they'll never actually visit.
+                  For investors thinking purely in financial terms, Dholera SIR investment plots and the broader <a href="https://anandamproperties.com/blog/dholera-sir-smart-city-investment">Dholera SIR smart city investment</a> story remain the headline reason to look at this belt. But for families, the weekend-home angle adds a second, more personal reason to <a href="https://anandamproperties.com/blog/buy-plots-in-gujarat">buy plots in Gujarat</a> here rather than parking money in a market they'll never actually visit.
                 </p>
 
                 <h2>What to Check Before You Commit</h2>
