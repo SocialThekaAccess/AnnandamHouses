@@ -1,4 +1,4 @@
-锘縤mport { useEffect } from "react";
+import { useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "./PageShell.css";
 import "./BlogPostPage.css";
@@ -77,7 +77,7 @@ export default function BlogPostClearTitlePlots() {
                 </p>
 
                 <p>
-                  For anyone planning to buy plots in Gujarat, legal clarity should come before promises of appreciation.
+                  For anyone planning to <a href="https://anandamproperties.com/">buy plots in Gujarat</a>, legal clarity should come before promises of appreciation. Explore <a href="https://anandamproperties.com/">plotted development near Ahmedabad</a> for practical guidance.
                 </p>
 
                 <h2>What Does Clear Title Mean?</h2>
@@ -178,7 +178,7 @@ export default function BlogPostClearTitlePlots() {
                 </p>
 
                 <p>
-                  Dholera SIR is part of the Delhi螕脟么Mumbai Industrial Corridor programme and is listed by NICDC as one of the greenfield industrial smart cities developed under the corridor strategy.
+                  Dholera SIR is part of the DelhiG囚Mumbai Industrial Corridor programme and is listed by NICDC as one of the greenfield industrial smart cities developed under the corridor strategy.
                 </p>
 
                 <p>This has created investor demand for:</p>
@@ -195,7 +195,7 @@ export default function BlogPostClearTitlePlots() {
 
                 <h2>Dholera Expressway Property Investment</h2>
                 <p>
-                  The Ahmedabad螕脟么Dholera Expressway strengthens the infrastructure case for the region.
+                  The AhmedabadG囚Dholera Expressway strengthens the infrastructure case for the region.
                 </p>
 
                 <p>
@@ -283,7 +283,7 @@ export default function BlogPostClearTitlePlots() {
                 </p>
 
                 <p>
-                  Anandam Exotica positions itself around the Dholera螕脟么Lothal corridor with access to Ahmedabad-side infrastructure and the Ahmedabad螕脟么Dholera growth route.
+                  Anandam Exotica positions itself around the DholeraG囚Lothal corridor with access to Ahmedabad-side infrastructure and the AhmedabadG囚Dholera growth route.
                 </p>
 
                 <p>Buyers should personally experience the route before purchasing.</p>
@@ -412,7 +412,7 @@ export default function BlogPostClearTitlePlots() {
 
                 <h2>Anandam Exotica and Clear Title Residential Plots Gujarat</h2>
                 <p>
-                  Anandam Exotica is marketed as a planned residential plotting destination serving buyers interested in the Dholera螕脟么Lothal corridor.
+                  Anandam Exotica is marketed as a planned residential plotting destination serving buyers interested in the DholeraG囚Lothal corridor.
                 </p>
 
                 <p>
@@ -443,7 +443,7 @@ export default function BlogPostClearTitlePlots() {
                 </p>
 
                 <p>
-                  Anandam Properties offers a plotted residential option in the Dholera螕脟么Lothal corridor, but every buyer should verify the exact property and documentation before purchase.
+                  Anandam Properties offers a plotted residential option in the DholeraG囚Lothal corridor, but every buyer should verify the exact property and documentation before purchase.
                 </p>
 
                 <p>

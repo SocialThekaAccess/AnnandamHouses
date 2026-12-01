@@ -89,7 +89,7 @@ export default function BlogDetailRailway({ onNavigate }) {
               <header className="bd-header">
                 <p className="bd-date">September 18, 2026 &nbsp;·&nbsp; 10 min read</p>
                 <h1 className="bd-title">Western Railway Issues ₹18,901.68 Crore EPC Tender for Sarkhej-Dholera Semi High-Speed Rail Line</h1>
-                <p className="bd-lead">Dholera's infrastructure development has taken another significant step forward with Western Railway issuing an Engineering, Procurement and Construction (EPC) tender worth ₹18,901.68 crore for the Sarkhej-Dholera Semi High-Speed Double Railway Line.</p>
+                <p className="bd-lead">Dholera's infrastructure development has taken another significant step forward with Western Railway issuing an Engineering, Procurement and Construction (EPC) tender worth ₹18,901.68 crore for the Sarkhej-Dholera Semi High-Speed Double Railway Line. Learn about <a href="/blog/dholera-expressway-property-investment-guide">Dholera expressway property investment</a> and explore <a href="/blog/plots-in-lothal-buyers-guide">plots in Lothal</a>.</p>
                 <p className="bd-lead">The proposed railway corridor will connect Sarkhej in Ahmedabad with Dholera and will also include dedicated spur connectivity towards Dholera International Airport and the National Maritime Heritage Complex (NMHC) at Lothal.</p>
                 <p className="bd-lead">This development follows the Union Cabinet's approval of the larger Ahmedabad (Sarkhej)-Dholera semi-high-speed rail project in May 2026.</p>
               </header>
