@@ -47,7 +47,7 @@
   <!-- Blog Index -->
   <url>
     <loc>https://anandamproperties.com/blog</loc>
-    <lastmod>2026-09-18</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -208,6 +208,46 @@
   <url>
     <loc>https://anandamproperties.com/blog/buy-plots-in-gujarat-investment-guide</loc>
     <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Blog: Plots in Lothal Residential Land Investment -->
+  <url>
+    <loc>https://anandamproperties.com/blog/plots-in-lothal-residential-land-investment</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Blog: Dholera SIR Investment Plots Understanding Future -->
+  <url>
+    <loc>https://anandamproperties.com/blog/dholera-sir-investment-plots-understanding-future</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Blog: Gated Community Plots Gujarat Security Amenities -->
+  <url>
+    <loc>https://anandamproperties.com/blog/gated-community-plots-gujarat-security-amenities</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Blog: Lothal Dholera Corridor Connectivity Infrastructure -->
+  <url>
+    <loc>https://anandamproperties.com/blog/lothal-dholera-corridor-connectivity-infrastructure</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- Blog: Buy Plots Gujarat Complete Guide -->
+  <url>
+    <loc>https://anandamproperties.com/blog/buy-plots-gujarat-complete-guide</loc>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
