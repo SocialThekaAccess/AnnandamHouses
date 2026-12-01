@@ -49,13 +49,13 @@ export default function BlogPostBuyPlotsInGujarat() {
                   
                   <p>Gujarat has long been one of India's most business-friendly states, with strong industry, ports, good roads and a culture that values land and trade. It is no surprise that many people want to buy plots in Gujarat, whether as a long-term holding, a future family home or a quiet weekend retreat. Yet land is not like other purchases. It is high-value, hard to inspect fully and wrapped in local rules. A little knowledge goes a long way in avoiding costly mistakes.</p>
 
-                  <p>This guide walks you through the essentials: the legal basics every buyer should know, how to think about long term investment plots Gujarat offers, what to look for in <a href="https://anandamproperties.com/">weekend home plots near Ahmedabad</a>, and a practical process from first enquiry to registration.</p>
+                  <p>This guide walks you through the essentials: the legal basics every buyer should know, how to think about long term investment plots Gujarat offers, what to look for in weekend home plots near Ahmedabad, and a practical process from first enquiry to registration.</p>
 
                   <h2>Why Buyers Are Looking at Land in Gujarat</h2>
                   <p>Several trends explain the growing interest in plots across the state.</p>
 
                   <ul>
-                    <li><strong>Infrastructure expansion.</strong> New expressways, industrial corridors, ports, airports and planned cities are changing how parts of Gujarat connect. The <a href="https://anandamproperties.com/">Ahmedabad Dholera Expressway</a>, for instance, opened in 2026 and reduces the Ahmedabad to Dholera journey to under an hour according to reports.</li>
+                    <li><strong>Infrastructure expansion.</strong> New expressways, industrial corridors, ports, airports and planned cities are changing how parts of Gujarat connect. The Ahmedabad Dholera Expressway, for instance, opened in 2026 and reduces the Ahmedabad to Dholera journey to under an hour according to reports.</li>
                     <li><strong>Industrial growth.</strong> Large manufacturing and technology projects can create jobs and increase demand for housing and services.</li>
                     <li><strong>Urban spillover.</strong> As Ahmedabad and other cities grow, buyers look further out for affordable land.</li>
                     <li><strong>Lifestyle change.</strong> Remote work and a taste for open space have increased interest in second homes and weekend getaways.</li>

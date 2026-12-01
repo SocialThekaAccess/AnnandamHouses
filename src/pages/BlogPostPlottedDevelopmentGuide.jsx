@@ -66,7 +66,7 @@ export default function BlogPostPlottedDevelopmentGuide() {
                   Most people judge a plotted project by its brochure: a clean render, a shiny gate and a few lines about "future growth." The real story is in the layout plan, the phasing schedule and the small print about who maintains what once the developer leaves. Buyers who learn to read these documents tend to choose better plots and avoid expensive surprises.
                 </p>
                 <p>
-                  This guide is about that skill. Instead of arguing why land is a good asset, it shows you how to look at plotted development near Ahmedabad the way an experienced buyer does, from the layout drawing to the long-term costs. It also covers how the same thinking applies to emerging markets such as <a href="https://anandamproperties.com/">Dholera Smart City plots</a> and understanding <a href="https://anandamproperties.com/">clear title residential plots in Gujarat</a>.
+                  This guide is about that skill. Instead of arguing why land is a good asset, it shows you how to look at plotted development near Ahmedabad the way an experienced buyer does, from the layout drawing to the long-term costs. It also covers how the same thinking applies to emerging markets such as Dholera.
                 </p>
 
                 <h2>What "Plotted Development" Actually Means</h2>

@@ -72,7 +72,7 @@ export default function DholeraAirportBlog() {
                     When a new airport is planned in a region, land prices, rental demand and business interest often start moving long before the first flight takes off. That is exactly why so many buyers are now searching for <strong>plots near Dholera international airport</strong>. Located in a planned industrial and urban region in Gujarat, the airport is one of the flagship projects associated with the Dholera Special Investment Region (SIR). For buyers, it raises an obvious question: is this the right time and the right place to invest?
                   </p>
                   <p>
-                    This guide answers that question practically. We explain why airport proximity matters, how to evaluate plots near Dholera SIR, what to know if you plan to buy plots in Gujarat, and how a weekend getaway plot can fit into a long-term land strategy. Along the way, we flag the risks and checks that every serious buyer should carry out. Explore more about <a href="https://anandamproperties.com/">Dholera Smart City plots</a> and understand <a href="https://anandamproperties.com/">Dholera expressway property investment</a>.
+                    This guide answers that question practically. We explain why airport proximity matters, how to evaluate <strong>plots near Dholera SIR</strong>, what to know if you plan to <strong>buy plots in Gujarat</strong>, and how a weekend getaway plot can fit into a long-term land strategy. Along the way, we flag the risks and checks that every serious buyer should carry out.
                   </p>
 
                   <h2>Why Airport Proximity Matters for Land Buyers</h2>

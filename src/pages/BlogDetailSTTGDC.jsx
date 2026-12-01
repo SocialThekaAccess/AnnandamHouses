@@ -62,7 +62,7 @@ export default function BlogDetailSTTGDC({ onNavigate }) {
                 <p className="bd-date">September 18, 2026 &nbsp;·&nbsp; 8 min read</p>
                 <h1 className="bd-title">STT GDC Dholera: ₹8,000–₹10,000 Crore Data Centre Investment Under Evaluation</h1>
                 <p className="bd-lead">
-                  Dholera is steadily gaining attention as one of Gujarat's emerging technology and infrastructure destinations. From semiconductor manufacturing and renewable energy to smart infrastructure and improved connectivity, multiple developments are contributing to the region's long-term growth story. Learn more about <a href="/blog/dholera-sir-investment-plots-guide">Dholera SIR investment plots</a> and explore <a href="/blog/dholera-smart-city-plots">Dholera Smart City plots</a>.
+                  Dholera is steadily gaining attention as one of Gujarat's emerging technology and infrastructure destinations. From semiconductor manufacturing and renewable energy to smart infrastructure and improved connectivity, multiple developments are contributing to the region's long-term growth story.
                 </p>
                 <p className="bd-lead">
                   The latest development attracting interest is STT GDC India's evaluation of a potential ₹8,000–₹10,000 crore investment in Dholera for sustainable, high-capacity digital infrastructure.

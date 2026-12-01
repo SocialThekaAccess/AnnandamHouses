@@ -72,7 +72,7 @@ export default function DholeraBlog() {
                     In the last few years, one name has appeared again and again in conversations about land investment in western India: Dholera. Planned as a greenfield industrial and urban region in Gujarat, it has drawn the attention of first-time buyers, seasoned investors and NRIs who want a stake in a long-term growth story. If you have been researching <strong>Dholera Smart City plots</strong>, you have probably noticed two things: plenty of excitement, and plenty of confusion.
                   </p>
                   <p>
-                    This guide cuts through the noise. We explain what Dholera is, why plots here attract attention, what to verify before you buy, and why well-planned, gated layouts are becoming the preferred choice for careful buyers. Whether you are buying for the first time or adding to a portfolio, the aim is simple: help you make a confident, informed decision. Learn more about <a href="https://anandamproperties.com/">Dholera SIR investment plots</a> and explore <a href="https://anandamproperties.com/">plots near Dholera International Airport</a>.
+                    This guide cuts through the noise. We explain what Dholera is, why plots here attract attention, what to verify before you buy, and why well-planned, gated layouts are becoming the preferred choice for careful buyers. Whether you are buying for the first time or adding to a portfolio, the aim is simple: help you make a confident, informed decision.
                   </p>
 
                   <h2>What Is Dholera and Why Is It in the News?</h2>

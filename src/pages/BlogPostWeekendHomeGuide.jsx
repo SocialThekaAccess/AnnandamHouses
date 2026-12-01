@@ -66,7 +66,7 @@ export default function BlogPostWeekendHomeGuide() {
                   Ask anyone who lives in Ahmedabad what they crave after a long work week, and the answer is usually the same: space, quiet and fresh air. Traffic on SG Highway, a packed calendar and a small apartment balcony can make even a short break feel out of reach. That is why weekend home plots near Ahmedabad have become one of the most talked-about options for families and working professionals.
                 </p>
                 <p>
-                  A weekend home is no longer a luxury reserved for industrialists. It is a practical lifestyle upgrade, and it starts with the right piece of land. This guide covers why the trend is growing, where to look, what to check before you commit, and how to turn an empty plot into a retreat your family will actually use. Consider exploring <a href="https://anandamproperties.com/">plots in Lothal</a> or understanding <a href="https://anandamproperties.com/">how to buy plots in Gujarat</a> for long-term value.
+                  A weekend home is no longer a luxury reserved for industrialists. It is a practical lifestyle upgrade, and it starts with the right piece of land. This guide covers why the trend is growing, where to look, what to check before you commit, and how to turn an empty plot into a retreat your family will actually use.
                 </p>
 
                 <h2>Why Ahmedabad Families Are Looking Beyond the City</h2>

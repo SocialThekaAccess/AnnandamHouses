@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+ï»¿import { useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "./PageShell.css";
 import "./BlogPostPage.css";
@@ -59,7 +59,7 @@ export default function BlogPostLothalCorridor() {
               <div className="blog-post__content">
               
                 <p>
-                  Every successful real estate investment begins with one simple decisionGÇöchoosing the right location before everyone else discovers its potential. Across India, major infrastructure projects have consistently transformed surrounding regions into thriving residential and commercial hubs. Gujarat is witnessing a similar transformation today through the rapidly developing Lothal-Dholera corridor.
+                  Every successful real estate investment begins with one simple decisionÎ“Ã‡Ã¶choosing the right location before everyone else discovers its potential. Across India, major infrastructure projects have consistently transformed surrounding regions into thriving residential and commercial hubs. Gujarat is witnessing a similar transformation today through the rapidly developing Lothal-Dholera corridor.
                 </p>
 
                 <p>
@@ -67,13 +67,13 @@ export default function BlogPostLothalCorridor() {
                 </p>
 
                 <p>
-                  This is precisely why many buyers are now exploring <a href="https://anandamproperties.com/">plots in Lothal</a> as part of a long-term investment strategy. Rather than focusing only on established investment pockets, informed buyers are identifying locations that are expected to benefit from future development over the coming decade. Consider exploring <a href="https://anandamproperties.com/">Dholera expressway property investment</a> opportunities.
+                  This is precisely why many buyers are now exploring plots in Lothal as part of a long-term investment strategy. Rather than focusing only on established investment pockets, informed buyers are identifying locations that are expected to benefit from future development over the coming decade.
                 </p>
 
                 <p>Let us understand why the Lothal-Dholera corridor is becoming one of Gujarat's most promising real estate destinations.</p>
 
                 <h2>The Importance of the Lothal-Dholera Corridor</h2>
-                <p>Infrastructure does not simply improve transportationGÇöit creates entirely new economic ecosystems.</p>
+                <p>Infrastructure does not simply improve transportationÎ“Ã‡Ã¶it creates entirely new economic ecosystems.</p>
 
                 <p>
                   The Lothal Dholera corridor plots are positioned within a region where industrial development, tourism, logistics, education, and residential expansion are expected to complement each other. Instead of relying on a single growth factor, this corridor benefits from multiple drivers working simultaneously.

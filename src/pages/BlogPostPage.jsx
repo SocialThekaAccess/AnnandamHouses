@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+ï»¿import { useEffect } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import "./PageShell.css";
 import "./BlogPostPage.css";
@@ -67,7 +67,7 @@ export default function BlogPostPage() {
             <div className="blog-post__content">
               
               <p>
-                If you are searching for a secure long-term investment or planning to build your dream home, <strong>Anandam Exotica</strong> by Anandam Properties offers thoughtfully planned residential plots in one of Gujarat's fastest-growing corridors. The project is strategically located near <a href="https://anandamproperties.com/">Dholera SIR</a>, the National Maritime Heritage Complex (NMHC), and major upcoming infrastructure developments, making it an attractive choice for both investors and end-users. Explore more about <a href="https://anandamproperties.com/">Dholera Smart City plots</a>.
+                If you are searching for a secure long-term investment or planning to build your dream home, <strong>Anandam Exotica</strong> by Anandam Properties offers thoughtfully planned residential plots in one of Gujarat's fastest-growing corridors. The project is strategically located near Dholera SIR, the National Maritime Heritage Complex (NMHC), and major upcoming infrastructure developments, making it an attractive choice for both investors and end-users.
               </p>
 
               <h2>Why Are Plots in Lothal Becoming Popular?</h2>
@@ -101,7 +101,7 @@ export default function BlogPostPage() {
               <p>Key infrastructure developments include:</p>
               <ul>
                 <li>Dholera International Airport</li>
-                <li>AhmedabadGÇôDholera Expressway</li>
+                <li>AhmedabadÎ“Ã‡Ã´Dholera Expressway</li>
                 <li>Semiconductor manufacturing hub</li>
                 <li>Industrial zones</li>
                 <li>Metro and railway connectivity</li>
@@ -221,7 +221,7 @@ export default function BlogPostPage() {
 
               <h2>Why Choose Anandam Exotica?</h2>
               <p>
-                Anandam Exotica is designed to provide buyers with more than just a plotGÇöit offers a future-ready community supported by transparent processes and strategic location advantages.
+                Anandam Exotica is designed to provide buyers with more than just a plotÎ“Ã‡Ã¶it offers a future-ready community supported by transparent processes and strategic location advantages.
               </p>
               <p>Key highlights include:</p>
               <ul>

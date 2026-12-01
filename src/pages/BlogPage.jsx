@@ -47,10 +47,6 @@ const BLOGS = [
     read: "18 min read",
     img: dholeraSIRInvestmentPlotsImg,
     link: "/blog/dholera-sir-investment-plots-guide",
-    internalLinks: [
-      { text: "Dholera Smart City plots", url: "/blog/dholera-smart-city-plots" },
-      { text: "investment plots Gujarat", url: "/blog/buy-plots-in-gujarat-investment-guide" }
-    ]
   },
   {
     tag: "Buyer's Guide",
@@ -60,10 +56,6 @@ const BLOGS = [
     read: "16 min read",
     img: plotsInLothalImg,
     link: "/blog/plots-in-lothal-buyers-guide",
-    internalLinks: [
-      { text: "plots in Lothal", url: "/blog/lothal-dholera-corridor-growth-hub" },
-      { text: "heritage tourism", url: "/blog/premium-plots-near-unesco-heritage-site-lothal-dholera" }
-    ]
   },
   {
     tag: "Infrastructure Investment",
@@ -73,10 +65,6 @@ const BLOGS = [
     read: "17 min read",
     img: dholeraExpresswayImg,
     link: "/blog/dholera-expressway-property-investment-guide",
-    internalLinks: [
-      { text: "Delhi Mumbai industrial corridor", url: "/blog/delhi-mumbai-industrial-corridor-real-estate-dholera" },
-      { text: "Dholera International Airport", url: "/blog/plots-near-dholera-international-airport" }
-    ]
   },
   {
     tag: "Project Spotlight",
@@ -86,10 +74,6 @@ const BLOGS = [
     read: "15 min read",
     img: anandamExoticaLothalImg,
     link: "/blog/anandam-exotica-lothal-gated-community",
-    internalLinks: [
-      { text: "clear title residential plots", url: "/blog/clear-title-residential-plots-gujarat" },
-      { text: "plotted development near Ahmedabad", url: "/blog/plotted-development-near-ahmedabad-layout-guide" }
-    ]
   },
   {
     tag: "Buyer's Guide",
