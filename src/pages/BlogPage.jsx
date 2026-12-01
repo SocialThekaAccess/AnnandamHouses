@@ -22,6 +22,11 @@ import dholeraSIRInvestmentPlotsImg from "../assets/Dholera SIR Investment Plots
 import plotsInLothalImg from "../assets/Plots in Lothal A Buyer's Guide to Land Near Gujarat's Ancient Harappan Port.png";
 import anandamExoticaLothalImg from "../assets/Anandam Exotica Lothal A Gated Plotted Community With Clear Titles in Gujarat's Growth Corridor.png";
 import buyPlotsInGujaratImg from "../assets/Buy Plots in Gujarat A Practical Guide to Long-Term Investment and Weekend Home Land.png";
+import plotsInLothalResidentialImg from "../assets/Plots in Lothal Discover Residential Land Opportunities in Gujarat's Emerging Growth Region.png";
+import dholeraSIRInvestmentPlotsGuideImg from "../assets/Dholera SIR Investment Plots Understanding the Future of Real Estate Investment in Gujarat.png";
+import gatedCommunityPlotsGujaratImg from "../assets/Gated Community Plots Gujarat Why Security Privacy and Shared Amenities Are Redefining Residential Land Investment.png";
+import lothalDholeraCorridorConnectivityImg from "../assets/Lothal-Dholera Corridor Connectivity How Infrastructure is Reshaping Gujarat's Real Estate Landscape.png";
+import buyPlotsGujaratCompleteGuideImg from "../assets/Buy Plots in Gujarat Complete Property Guide.png";
 import { useCallModal } from "../context/CallModalContext";
 
 const CallNowBtn = () => {
@@ -39,6 +44,51 @@ const CallNowBtn = () => {
 };
 
 const BLOGS = [
+  {
+    tag: "Buyer's Guide",
+    date: "November 2026",
+    title: "Plots in Lothal: Discover Residential Land Opportunities in Gujarat's Emerging Growth Region",
+    excerpt: "Explore plots in Lothal with Anandam Properties. Discover residential land opportunities, heritage surroundings, regional connectivity and long-term investment potential.",
+    read: "18 min read",
+    img: plotsInLothalResidentialImg,
+    link: "/blog/plots-in-lothal-residential-land-investment",
+  },
+  {
+    tag: "Investment Guide",
+    date: "November 2026",
+    title: "Dholera SIR Investment Plots: Understanding the Future of Real Estate Investment in Gujarat",
+    excerpt: "Understand Dholera SIR investment plots before you buy. Learn what Dholera Smart City plots offer, infrastructure updates, risks and verification steps.",
+    read: "19 min read",
+    img: dholeraSIRInvestmentPlotsGuideImg,
+    link: "/blog/dholera-sir-investment-plots-understanding-future",
+  },
+  {
+    tag: "Lifestyle & Investment",
+    date: "November 2026",
+    title: "Gated Community Plots Gujarat: Why Security, Privacy and Shared Amenities Are Redefining Residential Land Investment",
+    excerpt: "Discover gated community plots Gujarat offers and why families prefer gated plotted developments. Learn what makes secure residential plots Gujarat worth considering.",
+    read: "17 min read",
+    img: gatedCommunityPlotsGujaratImg,
+    link: "/blog/gated-community-plots-gujarat-security-amenities",
+  },
+  {
+    tag: "Infrastructure Investment",
+    date: "November 2026",
+    title: "Lothal-Dholera Corridor Connectivity: How Infrastructure is Reshaping Gujarat's Real Estate Landscape",
+    excerpt: "Understand Lothal-Dholera corridor connectivity, Dholera expressway, Delhi Mumbai industrial corridor and infrastructure shaping real estate value.",
+    read: "20 min read",
+    img: lothalDholeraCorridorConnectivityImg,
+    link: "/blog/lothal-dholera-corridor-connectivity-infrastructure",
+  },
+  {
+    tag: "Complete Guide",
+    date: "November 2026",
+    title: "Buy Plots in Gujarat: Complete Property Guide for Smart Investors",
+    excerpt: "Planning to buy plots in Gujarat? Complete guide covering legal checks, land types, Dholera SIR, Lothal opportunities and long-term investment strategies.",
+    read: "22 min read",
+    img: buyPlotsGujaratCompleteGuideImg,
+    link: "/blog/buy-plots-gujarat-complete-guide",
+  },
   {
     tag: "Investment Guide",
     date: "November 2026",
@@ -270,7 +320,7 @@ export default function BlogPage({ onNavigate }) {
           </div>
           <div className="blog-section-header__right">
             <div className="blog-section-header__stat">
-              <span className="blog-section-header__stat-num">18</span>
+              <span className="blog-section-header__stat-num">23</span>
               <span className="blog-section-header__stat-label">Articles</span>
             </div>
             <div className="blog-section-header__stat">
@@ -278,7 +328,7 @@ export default function BlogPage({ onNavigate }) {
               <span className="blog-section-header__stat-label">Latest Year</span>
             </div>
             <div className="blog-section-header__stat">
-              <span className="blog-section-header__stat-num">20</span>
+              <span className="blog-section-header__stat-num">22</span>
               <span className="blog-section-header__stat-label">Min Read</span>
             </div>
           </div>

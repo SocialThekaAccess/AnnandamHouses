@@ -37,6 +37,11 @@ import BlogPostPlotsInLothal from "./pages/BlogPostPlotsInLothal";
 import BlogPostDholeraExpresswayPropertyInvestment from "./pages/BlogPostDholeraExpresswayPropertyInvestment";
 import BlogPostAnandamExoticaLothal from "./pages/BlogPostAnandamExoticaLothal";
 import BlogPostBuyPlotsInGujarat from "./pages/BlogPostBuyPlotsInGujarat";
+import BlogPostPlotsInLothalResidential from "./pages/BlogPostPlotsInLothalResidential";
+import BlogPostDholeraSIRInvestmentPlotsGuide from "./pages/BlogPostDholeraSIRInvestmentPlotsGuide";
+import BlogPostGatedCommunityPlotsGujarat from "./pages/BlogPostGatedCommunityPlotsGujarat";
+import BlogPostLothalDholeraCorridorConnectivity from "./pages/BlogPostLothalDholeraCorridorConnectivity";
+import BlogPostBuyPlotsGujaratCompleteGuide from "./pages/BlogPostBuyPlotsGujaratCompleteGuide";
 import DholeraBlog from "./pages/DholeraBlog";
 import DholeraAirportBlog from "./pages/DholeraAirportBlog";
 import ContactPage from "./pages/ContactPage";
@@ -229,6 +234,11 @@ function AppInner() {
         <Route path="/blog/dholera-expressway-property-investment-guide" element={<BlogPostDholeraExpresswayPropertyInvestment />} />
         <Route path="/blog/anandam-exotica-lothal-gated-community" element={<BlogPostAnandamExoticaLothal />} />
         <Route path="/blog/buy-plots-in-gujarat-investment-guide" element={<BlogPostBuyPlotsInGujarat />} />
+        <Route path="/blog/plots-in-lothal-residential-land-investment" element={<BlogPostPlotsInLothalResidential />} />
+        <Route path="/blog/dholera-sir-investment-plots-understanding-future" element={<BlogPostDholeraSIRInvestmentPlotsGuide />} />
+        <Route path="/blog/gated-community-plots-gujarat-security-amenities" element={<BlogPostGatedCommunityPlotsGujarat />} />
+        <Route path="/blog/lothal-dholera-corridor-connectivity-infrastructure" element={<BlogPostLothalDholeraCorridorConnectivity />} />
+        <Route path="/blog/buy-plots-gujarat-complete-guide" element={<BlogPostBuyPlotsGujaratCompleteGuide />} />
         <Route path="/blog/dholera-smart-city-plots" element={<DholeraBlog />} />
         <Route path="/blog/plots-near-dholera-international-airport" element={<DholeraAirportBlog />} />
         <Route path="/contact-us" element={<ContactPage />} />
