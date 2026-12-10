@@ -9,21 +9,21 @@ export default function BlogPostClearTitlePlots() {
   
   useEffect(() => {
     // SEO Meta Tags
-    document.title = "Clear Title Residential Plots Gujarat | Buy Plots in Gujarat";
+    document.title = "Clear Title Residential Plots Gujarat: 10 Checks Before You Buy";
     
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
-      metaDescription.setAttribute("content", "Looking for clear title residential plots Gujarat? Learn what to verify before you buy plots in Gujarat and how to evaluate long-term plotted investments near Dholera.");
+      metaDescription.setAttribute("content", "Looking for clear title residential plots Gujarat? Check 7/12 records, NA orders, RERA, zoning and title reports before you buy plots near Dholera SIR or Ahmedabad.");
     }
     
     const ogTitle = document.querySelector('meta[property="og:title"]');
     if (ogTitle) {
-      ogTitle.setAttribute("content", "Clear Title Residential Plots Gujarat | Buy Plots in Gujarat");
+      ogTitle.setAttribute("content", "Clear Title Residential Plots Gujarat: 10 Checks Before You Buy");
     }
     
     const ogDescription = document.querySelector('meta[property="og:description"]');
     if (ogDescription) {
-      ogDescription.setAttribute("content", "Looking for clear title residential plots Gujarat? Learn what to verify before you buy plots in Gujarat and how to evaluate long-term plotted investments near Dholera.");
+      ogDescription.setAttribute("content", "Looking for clear title residential plots Gujarat? Check 7/12 records, NA orders, RERA, zoning and title reports before you buy plots near Dholera SIR or Ahmedabad.");
     }
   }, []);
 
@@ -46,7 +46,7 @@ export default function BlogPostClearTitlePlots() {
               {/* Article Header */}
               <header className="blog-post__header">
                 <h1 className="blog-post__title">
-                  Clear Title Residential Plots Gujarat: What to Check Before You Buy Plots in Gujarat for Long-Term Investment
+                  Clear Title Residential Plots Gujarat: 10 Legal Checks Every Buyer Must Make
                 </h1>
               </header>
 
@@ -59,396 +59,162 @@ export default function BlogPostClearTitlePlots() {
               <div className="blog-post__content">
               
                 <p>
-                  Land remains one of the most popular forms of real estate investment in India.
+                  Land has always been one of India's most trusted investments. It does not wear out like a car, it does not need constant repairs like an old flat, and in fast-growing regions its value can rise significantly over time. That is why so many families and investors want to buy plots in Gujarat, especially around Ahmedabad and the Dholera region.
                 </p>
 
                 <p>
-                  Many buyers prefer plots because they provide direct ownership of land, flexibility for future construction and the possibility of holding the asset over a long period.
-                </p>
-
-                <p>But <a href="https://anandamproperties.com/blog/buy-plots-in-gujarat">land investment</a> also requires careful verification.</p>
-
-                <p>
-                  Unlike buying a finished apartment in an established community, purchasing a plot involves questions about title, access, survey details, approvals, registration and future development.
+                  But land also carries a unique risk. Unlike a new car or a mobile phone, a plot does not come with a simple guarantee. Its value depends entirely on the paperwork behind it. A beautiful plot with a defective title can lead to years of court cases, frozen money and heartbreak.
                 </p>
 
                 <p>
-                  This is why searches for clear title residential plots Gujarat have become increasingly relevant.
+                  This guide explains, in simple language, the ten checks you should make before buying any residential plot in Gujarat. Whether you are a first-time buyer or an experienced investor, following these steps will help you invest with confidence.
+                </p>
+
+                <h2>What Does "Clear Title" Actually Mean?</h2>
+                <p>
+                  A plot has a clear title when the seller has full, legal and undisputed ownership of the land and the right to sell it, with no pending claims, loans, court cases or government restrictions that could affect your ownership.
                 </p>
 
                 <p>
-                  For anyone planning to buy plots in Gujarat, legal clarity should come before promises of appreciation.
+                  In practice, this means the chain of ownership can be traced cleanly over many years, the land has been legally converted for residential use, and nothing in the records contradicts the seller's claim. Buyers searching for clear title residential plots Gujarat should treat this as the starting point, not an optional extra.
                 </p>
 
-                <h2>What Does Clear Title Mean?</h2>
+                <h2>Check 1: The 7/12 Extract (Satbara Utara)</h2>
                 <p>
-                  In simple terms, a clear property title generally indicates that ownership can be established without unresolved competing claims or undisclosed legal complications.
+                  The 7/12 extract is the basic land record in Gujarat. It shows the survey number, area, current owner's name, type of land, and any rights, loans or disputes recorded against it.
                 </p>
-
-                <p>However, property documentation can be complex.</p>
 
                 <p>
-                  Buyers should not rely only on the phrase "clear title" in an advertisement.
+                  Check that the seller's name appears as the owner, that the area matches what you are being sold, and that there are no entries for bank loans, government acquisition or disputes. Gujarat's land records can be viewed online through the state's AnyROR portal, which makes this first check quick and easy.
                 </p>
 
-                <p>Independent legal review is recommended.</p>
+                <h2>Check 2: Form 8A and Mutation Entries</h2>
+                <p>
+                  Form 8A lists all land holdings of an owner in a village, while mutation entries (Form 6, also called Hakk Patrak) record every change of ownership over time, such as sales, inheritance or gifts.
+                </p>
 
-                <p>Depending on the property, relevant checks may include:</p>
+                <p>
+                  Review the mutation entries carefully. Each transfer should be properly recorded and approved. Missing links in the chain, or entries marked as pending or disputed, are red flags that need explanation.
+                </p>
+
+                <h2>Check 3: Non-Agricultural (NA) Permission</h2>
+                <p>
+                  Agricultural land in Gujarat cannot simply be used for housing. It must first be converted to non-agricultural use through an NA order issued by the competent authority.
+                </p>
+
+                <p>
+                  Ask for a copy of the NA order and check that it covers the specific survey number, the full area of the project, and residential use. Plots sold on agricultural land without proper conversion can create serious problems when you try to build or resell.
+                </p>
+
+                <h2>Check 4: Title Search Report</h2>
+                <p>
+                  A title search report, prepared by an experienced lawyer, traces the ownership of the land over the last 30 years or more. It examines sale deeds, inheritance records, mutation entries and court records to confirm that the title is clean.
+                </p>
+
+                <p>
+                  Reputable developers often provide a title clearance certificate from their lawyers. Even so, it is wise to have your own lawyer review it independently. The small fee is a tiny fraction of the plot's value and can save you from major losses.
+                </p>
+
+                <h2>Check 5: Encumbrance Check</h2>
+                <p>
+                  An encumbrance is any financial or legal liability on the property, such as a mortgage, unpaid loan or lien. Check the records at the sub-registrar's office for the relevant period to confirm that the land is free from such liabilities.
+                </p>
+
+                <p>
+                  If the land was mortgaged in the past, ask for proof that the loan has been fully repaid and the charge removed.
+                </p>
+
+                <h2>Check 6: RERA Registration</h2>
+                <p>
+                  Under the Real Estate (Regulation and Development) Act, most plotted projects above a certain size must be registered with the state regulator. In Gujarat, this is the Gujarat Real Estate Regulatory Authority (GujRERA).
+                </p>
+
+                <p>
+                  Check the project's registration number on the GujRERA website. The registration page shows approved layouts, project details, timelines and the promoter's information. A registered project gives you additional legal protection if the developer fails to deliver as promised.
+                </p>
+
+                <h2>Check 7: Zoning and Development Plan</h2>
+                <p>
+                  This check is especially important for buyers looking at plots near Dholera SIR. The Dholera Special Investment Region has its own development plan, prepared by the Dholera Special Investment Region Development Authority (DSIRDA), which divides land into zones such as residential, industrial, commercial and green areas.
+                </p>
+
+                <p>You need to know:</p>
                 <ul>
-                  <li>Ownership chain</li>
-                  <li>Revenue records</li>
-                  <li>Survey information</li>
-                  <li>Encumbrance-related documentation</li>
-                  <li>Land-use status</li>
-                  <li>Registration eligibility</li>
-                  <li>Applicable permissions</li>
-                  <li>Access rights</li>
-                </ul>
-
-                <p>The exact documents required can vary.</p>
-
-                <p>
-                  A qualified local property lawyer can help buyers understand the specific transaction.
-                </p>
-
-                <h2>Why Title Matters More Than Future Price</h2>
-                <p>Imagine two plots.</p>
-
-                <p>
-                  Plot A is in a high-growth area but has unclear documentation.
-                </p>
-
-                <p>
-                  Plot B is in a developing area with transparent ownership and documentation.
-                </p>
-
-                <p>
-                  A buyer may be tempted by Plot A because the location sounds more exciting.
-                </p>
-
-                <p>
-                  But legal problems can prevent resale, construction or financing.
-                </p>
-
-                <p>
-                  This is why people looking for long term investment plots Gujarat should put legal security ahead of speculative appreciation.
-                </p>
-
-                <h2>Anandam's Approach to Documentation</h2>
-                <p>
-                  <a href="https://anandamproperties.com/about-us">Anandam Properties</a> describes its plotting offering as title-clear, registry-ready and available with documentation assistance.
-                </p>
-
-                <p>
-                  Its website also states that the team supports buyers from inquiry through registration.
-                </p>
-
-                <p>
-                  This can make the buying process easier, especially for first-time land buyers and NRIs.
-                </p>
-
-                <p>
-                  However, responsible buyers should still independently verify documents.
-                </p>
-
-                <p>Developer support and buyer due diligence should work together.</p>
-
-                <h2>Why Buyers Want to Buy Plots in Gujarat</h2>
-                <p>Gujarat has a diverse real estate market.</p>
-
-                <p>Buyers consider plots for:</p>
-                <ul>
-                  <li>Future homes</li>
-                  <li>Weekend residences</li>
-                  <li>Retirement</li>
-                  <li>Investment</li>
-                  <li>Family asset creation</li>
-                  <li>Portfolio diversification</li>
+                  <li>Is the plot inside or outside the official SIR boundary?</li>
+                  <li>If inside, which zone is it in, and does that zone permit residential use?</li>
+                  <li>If outside, which local authority governs it, and what are the applicable rules?</li>
+                  <li>Is any part of the land earmarked for a road, utility or public use in a town planning scheme?</li>
                 </ul>
 
                 <p>
-                  Infrastructure development has also encouraged investors to explore emerging regions rather than focusing only on established cities.
+                  Many projects marketed as "Dholera" plots are located near, but outside, the SIR boundary. That is not necessarily a problem, but you should know exactly where your plot sits so that your expectations about infrastructure and growth are realistic.
                 </p>
 
-                <p>Dholera is one such region.</p>
-
-                <h2>Dholera SIR Smart City Investment</h2>
+                <h2>Check 8: Approved Layout and Plot Demarcation</h2>
                 <p>
-                  Growing interest in Dholera SIR smart city investment is connected to large-scale industrial and infrastructure development.
+                  The project layout should be approved by the relevant authority, showing plot numbers, sizes, internal roads, open spaces and amenities. During your site visit, check that your plot is physically marked on the ground and matches the approved layout.
                 </p>
 
                 <p>
-                  Dholera SIR is part of the DelhiΓÇôMumbai Industrial Corridor programme and is listed by NICDC as one of the greenfield industrial smart cities developed under the corridor strategy.
+                  Ask for the exact plot number, dimensions and boundaries in writing before booking, and make sure these details appear in the agreement and sale deed.
                 </p>
 
-                <p>This has created investor demand for:</p>
+                <h2>Check 9: Access, Roads and Basic Infrastructure</h2>
+                <p>
+                  A plot with a clean title but no legal access road is a poor investment. Confirm that the project has proper approach roads connected to public roads, and that internal roads, drainage, electricity and water arrangements are either in place or clearly committed in writing.
+                </p>
+
+                <p>
+                  This is one of the reasons many buyers now prefer gated community plots Gujarat developers offer. A well-planned gated project typically includes compound walls, security, internal roads, street lighting, landscaped open spaces and common amenities, all within a single approved layout.
+                </p>
+
+                <h2>Check 10: The Sale Agreement and Registration</h2>
+                <p>
+                  Finally, read every clause of the sale agreement before signing. Check:
+                </p>
                 <ul>
-                  <li>Dholera SIR investment plots</li>
-                  <li>Dholera Smart City plots</li>
-                  <li>Residential plotted projects near Dholera</li>
-                  <li>Land linked to the wider growth corridor</li>
-                </ul>
-
-                <p>But location and legal status should always be checked separately.</p>
-
-                <p>Not every plot using Dholera branding is identical.</p>
-
-                <h2>Dholera Expressway Property Investment</h2>
-                <p>
-                  The AhmedabadΓÇôDholera Expressway strengthens the infrastructure case for the region.
-                </p>
-
-                <p>
-                  The approximately 109 km corridor is designed to improve road connectivity between Ahmedabad and Dholera. In February 2026 it was opened for public testing.
-                </p>
-
-                <p>
-                  This has increased interest in Dholera expressway property investment and plotted projects connected with the corridor.
-                </p>
-
-                <p>
-                  Road connectivity can influence property demand because people generally prefer land that is easier to access.
-                </p>
-
-                <p>
-                  However, the investor should still check the local road from the expressway or highway to the actual plot.
-                </p>
-
-                <h2>Plots Near Dholera International Airport</h2>
-                <p>
-                  Many investors also search for plots near Dholera international airport.
-                </p>
-
-                <p>
-                  The airport is an important infrastructure project, but buyers should use accurate information.
-                </p>
-
-                <p>
-                  As of July 2026, the Union Civil Aviation Ministry was still reviewing the ongoing construction and completion roadmap.
-                </p>
-
-                <p>
-                  Therefore, property marketing should not present the airport as a fully operational facility before official commissioning.
-                </p>
-
-                <p>
-                  For investment analysis, ask how airport development could affect future employment, logistics and connectivity rather than simply focusing on distance.
-                </p>
-
-                <h2>Delhi Mumbai Industrial Corridor Real Estate</h2>
-                <p>Dholera's connection with the DMIC adds another layer.</p>
-
-                <p>
-                  Delhi Mumbai industrial corridor real estate attracts buyers because industrial corridors can support economic activity across multiple sectors.
-                </p>
-
-                <p>
-                  NICDC describes the DMIC as a major industrial corridor following the Western Dedicated Freight Corridor from Delhi NCR toward Mumbai and passing through Gujarat.
-                </p>
-
-                <p>
-                  A residential plot connected to an industrial region may benefit if future workers, businesses and families require housing.
-                </p>
-
-                <p>That development, however, takes time.</p>
-
-                <h2>Long Term Investment Plots Gujarat</h2>
-                <p>Land is often best suited to investors who can wait.</p>
-
-                <p>For long term investment plots Gujarat, the investor should consider:</p>
-                <ul>
-                  <li>Development timeline</li>
-                  <li>Regional employment</li>
-                  <li>Future population</li>
-                  <li>Infrastructure</li>
-                  <li>Residential demand</li>
-                  <li>Resale market</li>
-                  <li>Property tax and ownership costs</li>
-                  <li>Legal clarity</li>
+                  <li>Total price, payment schedule and what is included</li>
+                  <li>Plot number, size and boundaries</li>
+                  <li>Timeline for development and possession</li>
+                  <li>Responsibility for maintenance charges</li>
+                  <li>Penalties for delay by either party</li>
+                  <li>Cancellation and refund terms</li>
                 </ul>
 
                 <p>
-                  Do not invest solely because someone promises a particular future price.
+                  The sale deed must be registered at the sub-registrar's office, with the applicable stamp duty and registration fees paid. Keep certified copies of every document, and ensure the mutation entry is updated in your name after registration.
                 </p>
 
-                <p>Real estate returns cannot be guaranteed.</p>
-
-                <h2>Plotted Development Near Ahmedabad</h2>
-                <p>
-                  Ahmedabad is a major source market for buyers evaluating Dholera and Lothal.
-                </p>
-
-                <p>
-                  The improving road corridor makes a plotted development near Ahmedabad attractive to people who want to own land outside the dense urban core while remaining connected to the metropolitan region.
-                </p>
-
-                <p>
-                  Anandam Exotica positions itself around the DholeraΓÇôLothal corridor with access to Ahmedabad-side infrastructure and the AhmedabadΓÇôDholera growth route.
-                </p>
-
-                <p>Buyers should personally experience the route before purchasing.</p>
-
-                <p>
-                  Maps cannot fully communicate road quality, neighbourhood development or surrounding land use.
-                </p>
-
-                <h2>Premium Plots Near UNESCO Heritage Site</h2>
-                <p>Lothal has also become part of the region's property narrative.</p>
-
-                <p>
-                  Some investors search for premium plots near UNESCO heritage site.
-                </p>
-
-                <p>
-                  For accuracy, Lothal is currently included on UNESCO's Tentative List rather than the World Heritage List itself.
-                </p>
-
-                <p>
-                  The Government is also developing the National Maritime Heritage Complex at Lothal.
-                </p>
-
-                <p>
-                  The project is intended to present India's maritime heritage through museums, galleries, educational spaces and other visitor-oriented components.
-                </p>
-
-                <p>
-                  This could strengthen tourism and regional visibility over time.
-                </p>
-
-                <h2>What to Inspect During a Site Visit</h2>
-                <p>
-                  A site visit should involve more than looking at the sample plot.
-                </p>
-
-                <p>Check:</p>
-
-                <p><strong>Approach Road</strong><br />Is the site easily accessible?</p>
-
-                <p><strong>Internal Development</strong><br />Are internal roads and planned features visible?</p>
-
-                <p><strong>Surroundings</strong><br />What currently exists around the project?</p>
-
-                <p><strong>Plot Identification</strong><br />Can the exact plot be identified?</p>
-
-                <p><strong>Boundary</strong><br />Is the development clearly demarcated?</p>
-
-                <p><strong>Infrastructure</strong><br />What development is complete today?</p>
-
-                <p>
-                  Anandam Exotica currently highlights wide internal roads, green surroundings, controlled entry concepts and community-led amenities.
-                </p>
-
-                <p>
-                  Buyers should verify current on-ground status during the visit.
-                </p>
-
-                <h2>Questions to Ask Before Registration</h2>
-                <p>Before you buy plots in Gujarat, ask the seller:</p>
-                <ol>
-                  <li>Who is the legal owner?</li>
-                  <li>What exactly will be registered?</li>
-                  <li>Can I review the title documentation?</li>
-                  <li>What approvals apply?</li>
-                  <li>What development has already been completed?</li>
-                  <li>Are there maintenance charges?</li>
-                  <li>What is the payment schedule?</li>
-                  <li>What additional registration costs apply?</li>
-                  <li>When can possession be taken?</li>
-                  <li>Can I independently verify the documentation?</li>
-                </ol>
-
-                <p>
-                  A trustworthy seller should be comfortable with detailed questions.
-                </p>
-
-                <h2>Avoid Emotional Buying</h2>
-                <p>
-                  Real estate site visits are often designed to create excitement.
-                </p>
-
-                <p>You may see:</p>
+                <h2>Red Flags to Watch Out For</h2>
                 <ul>
-                  <li>Attractive layouts</li>
-                  <li>Development plans</li>
-                  <li>Future infrastructure maps</li>
-                  <li>Investment projections</li>
+                  <li>Prices far below the surrounding market</li>
+                  <li>Pressure to pay a large amount in cash or before documents are shared</li>
+                  <li>No RERA registration where it is required</li>
+                  <li>Vague answers about NA permission or zoning</li>
+                  <li>Multiple owners or family members not party to the sale</li>
+                  <li>Reluctance to allow independent legal verification</li>
                 </ul>
 
                 <p>
-                  These can be useful, but do not make an immediate decision only because the presentation is impressive.
+                  If you see any of these, pause and investigate further before paying.
                 </p>
 
-                <p>Review the documents afterward.</p>
-
-                <p>Compare alternatives.</p>
-
-                <p>Then decide.</p>
-
-                <h2>Who Should Consider Long-Term Plotted Investment?</h2>
-                <p>Plots may suit buyers who:</p>
-                <ul>
-                  <li>Have surplus capital</li>
-                  <li>Can invest for several years</li>
-                  <li>Want physical land ownership</li>
-                  <li>Understand market risk</li>
-                  <li>Do not require immediate rental income</li>
-                  <li>Are comfortable researching developing locations</li>
-                </ul>
-
+                <h2>Why Due Diligence Pays Off</h2>
                 <p>
-                  They may be less suitable for investors who need predictable monthly cash flow.
+                  It can be tempting to skip some of these checks, especially when a project looks attractive and a salesperson says plots are selling fast. But a few days spent on verification can protect an investment you will hold for many years. Clean documentation also makes it far easier to resell your plot, take a loan against it, or pass it on to your children.
                 </p>
 
                 <div className="blog-post__cta-box">
-                  <h3>Ready to Explore Clear Title Plots?</h3>
-                  <p>Speak with our team for location guidance, pricing details, and site visit arrangements.</p>
+                  <h3>Buy with Confidence at Anandam Exotica</h3>
+                  <p>At Anandam Properties, we believe transparency is the foundation of every good land investment. Our Anandam Exotica project offers premium residential plots in a gated community near Lothal and the Dholera SIR region, with clear titles and transparent guidance for every buyer.</p>
+                  <p>We encourage you to review all documents, consult your own lawyer, and visit the site before you decide.</p>
                   <button className="gold-btn" onClick={() => navigate("/contact-us")}>
-                    Contact Our Team
+                    Book a Free Site Visit
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                       <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
                     </svg>
                   </button>
                 </div>
-
-                <h2>Anandam Exotica and Clear Title Residential Plots Gujarat</h2>
-                <p>
-                  <a href="https://anandamproperties.com/our-projects">Anandam Exotica</a> is marketed as a planned residential plotting destination serving buyers interested in the DholeraΓÇôLothal corridor.
-                </p>
-
-                <p>
-                  The developer highlights legal clarity, registry readiness, immediate possession, planned development and support during documentation.
-                </p>
-
-                <p>
-                  These features are relevant for buyers searching clear title residential plots Gujarat.
-                </p>
-
-                <p>
-                  The next step should be independent verification and a site visit.
-                </p>
-
-                <h2>Final Thoughts</h2>
-                <p>When you buy plots in Gujarat, legal clarity should come first.</p>
-
-                <p>Infrastructure potential matters.</p>
-
-                <p>Location matters.</p>
-
-                <p>Future demand matters.</p>
-
-                <p>But ownership and documentation are fundamental.</p>
-
-                <p>
-                  For investors considering Dholera SIR smart city investment, Dholera expressway property investment, Dholera Smart City plots, plots near Dholera international airport or long term investment plots Gujarat, combine growth research with legal due diligence.
-                </p>
-
-                <p>
-                  Anandam Properties offers a plotted residential option in the DholeraΓÇôLothal corridor, but every buyer should verify the exact property and documentation before purchase.
-                </p>
-
-                <p>
-                  A plot should give you confidence not only about tomorrow's potential but also about today's ownership.
-                </p>
 
               </div>
 
