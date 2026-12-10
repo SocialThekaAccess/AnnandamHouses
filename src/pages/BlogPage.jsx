@@ -11,7 +11,7 @@ import weekendHomeImg from "../assets/Weekend Home Plots Near Ahmedabad Why Fami
 import microLocationImg from "../assets/Plots in Lothal Why the Lothal-Dholera Corridor is the Next Growth Hub.png";
 import dholeraExpresswayImg from "../assets/Dholera Expressway Property Investment How Connectivity Shapes Land Value in Gujarat.png";
 import dholeraSIRSmartCityImg from "../assets/Dholera SIR Smart City Investment_ Understanding Dholera SIR Investment Plots and Dholera Smart City Plots.png";
-import dmicRealEstateImg from "../assets/Delhi Mumbai Industrial Corridor Real Estate_ Why Plots Near Dholera International Airport Are Drawing Attention.png";
+import dmicRealEstateImg from "../assets/How Dholera Became Gujarat's Most Watched Land Market.png";
 import clearTitlePlotsImg from "../assets/Clear Title Residential Plots Gujarat 10 Legal Checks Every Buyer Must Make.png";
 import premiumUNESCOPlotsImg from "../assets/Premium Plots Near UNESCO Heritage Site_ Exploring Lothal, Dholera and Long-Term Investment Plots in Gujarat.png";
 import dholeraSmartCityPlotsImg from "../assets/DholeraSmartCityPlots.png";

@@ -2,7 +2,7 @@
 import { Link, useNavigate } from "react-router-dom";
 import "./PageShell.css";
 import "./BlogPostPage.css";
-import featuredImg from "../assets/Delhi Mumbai Industrial Corridor Real Estate_ Why Plots Near Dholera International Airport Are Drawing Attention.png";
+import featuredImg from "../assets/How Dholera Became Gujarat's Most Watched Land Market.png";
 
 export default function BlogPostDMICRealEstate() {
   const navigate = useNavigate();
