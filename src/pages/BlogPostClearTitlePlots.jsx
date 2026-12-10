@@ -216,6 +216,13 @@ export default function BlogPostClearTitlePlots() {
                   </button>
                 </div>
 
+                <h2>Related Reading</h2>
+                <p>If you found this guide helpful, you may also want to read:</p>
+                <ul>
+                  <li><a href="/blog/delhi-mumbai-industrial-corridor-real-estate-dholera" onClick={(e) => { e.preventDefault(); navigate("/blog/delhi-mumbai-industrial-corridor-real-estate-dholera"); }}>Delhi Mumbai Industrial Corridor Real Estate: How Dholera Became Gujarat's Most Watched Land Market</a> – Understand the bigger infrastructure picture driving demand in the Dholera region.</li>
+                  <li><a href="/blog/buy-plots-gujarat-complete-guide" onClick={(e) => { e.preventDefault(); navigate("/blog/buy-plots-gujarat-complete-guide"); }}>Buy Plots in Gujarat: Complete Property Guide for Smart Investors</a> – A comprehensive guide covering legal checks, land types, and long-term investment strategies across Gujarat.</li>
+                </ul>
+
               </div>
 
               {/* Article Footer CTA */}

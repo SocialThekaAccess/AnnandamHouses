@@ -176,6 +176,13 @@ export default function BlogPostDMICRealEstate() {
                   </button>
                 </div>
 
+                <h2>Related Reading</h2>
+                <p>If you're exploring the Dholera region, these guides will help you make informed decisions:</p>
+                <ul>
+                  <li><a href="/blog/clear-title-residential-plots-gujarat" onClick={(e) => { e.preventDefault(); navigate("/blog/clear-title-residential-plots-gujarat"); }}>Clear Title Residential Plots Gujarat: 10 Legal Checks Every Buyer Must Make</a> – A step-by-step guide to verifying land documentation before you invest.</li>
+                  <li><a href="/blog/dholera-sir-investment-plots-understanding-future" onClick={(e) => { e.preventDefault(); navigate("/blog/dholera-sir-investment-plots-understanding-future"); }}>Dholera SIR Investment Plots: Understanding the Future of Real Estate Investment in Gujarat</a> – Learn what to verify before investing in Dholera Smart City plots.</li>
+                </ul>
+
               </div>
 
               {/* Article Footer CTA */}
