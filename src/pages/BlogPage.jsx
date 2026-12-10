@@ -45,6 +45,24 @@ const CallNowBtn = () => {
 
 const BLOGS = [
   {
+    tag: "Legal Guide",
+    date: "December 2026",
+    title: "Clear Title Residential Plots Gujarat: 10 Legal Checks Every Buyer Must Make",
+    excerpt: "Looking for clear title residential plots Gujarat? Check 7/12 records, NA orders, RERA, zoning and title reports before you buy plots near Dholera SIR or Ahmedabad.",
+    read: "15 min read",
+    img: clearTitlePlotsImg,
+    link: "/blog/clear-title-residential-plots-gujarat",
+  },
+  {
+    tag: "Industrial Corridor",
+    date: "December 2026",
+    title: "Delhi Mumbai Industrial Corridor Real Estate: How Dholera Became Gujarat's Most Watched Land Market",
+    excerpt: "How Delhi Mumbai industrial corridor real estate is shaping Dholera: the airport, expressway, semiconductor fab and what they mean for plot buyers near Ahmedabad.",
+    read: "14 min read",
+    img: dmicRealEstateImg,
+    link: "/blog/delhi-mumbai-industrial-corridor-real-estate-dholera",
+  },
+  {
     tag: "Buyer's Guide",
     date: "November 2026",
     title: "Plots in Lothal: Discover Residential Land Opportunities in Gujarat's Emerging Growth Region",
@@ -205,24 +223,6 @@ const BLOGS = [
     read: "14 min read",
     img: dholeraSIRSmartCityImg,
     link: "/blog/dholera-sir-smart-city-investment",
-  },
-  {
-    tag: "Industrial Corridor",
-    date: "September 2026",
-    title: "Delhi Mumbai Industrial Corridor Real Estate: Why Plots Near Dholera International Airport Are Drawing Attention",
-    excerpt: "Explore Delhi Mumbai industrial corridor real estate and plots near Dholera International Airport, including Dholera SIR, expressway and long-term property factors.",
-    read: "13 min read",
-    img: dmicRealEstateImg,
-    link: "/blog/delhi-mumbai-industrial-corridor-real-estate-dholera",
-  },
-  {
-    tag: "Legal Guide",
-    date: "September 2026",
-    title: "Clear Title Residential Plots Gujarat: What to Check Before You Buy Plots in Gujarat for Long-Term Investment",
-    excerpt: "Looking for clear title residential plots Gujarat? Learn what to verify before you buy plots in Gujarat and how to evaluate long-term plotted investments near Dholera.",
-    read: "11 min read",
-    img: clearTitlePlotsImg,
-    link: "/blog/clear-title-residential-plots-gujarat",
   },
   {
     tag: "Heritage & Tourism",
