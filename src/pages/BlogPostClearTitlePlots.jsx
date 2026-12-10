@@ -2,7 +2,7 @@
 import { Link, useNavigate } from "react-router-dom";
 import "./PageShell.css";
 import "./BlogPostPage.css";
-import featuredImg from "../assets/Residential Plots Gujarat_ What to Check Before You Buy Plots in Gujarat for Long-Term Investment.png";
+import featuredImg from "../assets/Clear Title Residential Plots Gujarat 10 Legal Checks Every Buyer Must Make.png";
 
 export default function BlogPostClearTitlePlots() {
   const navigate = useNavigate();
