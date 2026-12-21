@@ -3,7 +3,7 @@ import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import "./BlogPostPage.css";
 import "./PageShell.css";
-import featuredImg from "../assets/Dholera SIR Investment Plots Understanding the Future of Real Estate Investment in Gujarat.png";
+import featuredImg from "../assets/Your 2027 Watchlist of Dholera SIR Smart City Investment Milestones Before You Buy a Plot.png";
 
 export default function BlogPostDholeraSIR2027Watchlist() {
   useEffect(() => {

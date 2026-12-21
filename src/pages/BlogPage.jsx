@@ -27,6 +27,8 @@ import dholeraSIRInvestmentPlotsGuideImg from "../assets/Dholera SIR Investment 
 import gatedCommunityPlotsGujaratImg from "../assets/GatedCommunityPlotsGujaratNew.png";
 import lothalDholeraCorridorConnectivityImg from "../assets/LothalDholeraCorridorPlotsInfrastructure.png";
 import buyPlotsGujaratCompleteGuideImg from "../assets/BuyPlotsGujaratCompleteGuide.png";
+import dholeraSIR2027WatchlistImg from "../assets/Your 2027 Watchlist of Dholera SIR Smart City Investment Milestones Before You Buy a Plot.png";
+import weekendHomeCostsImg from "../assets/What Owning Weekend Home Plots Near Ahmedabad Really Costs You Beyond the Plot Price.png";
 import { useCallModal } from "../context/CallModalContext";
 
 const CallNowBtn = () => {
@@ -50,7 +52,7 @@ const BLOGS = [
     title: "Your 2027 Watchlist of Dholera SIR Smart City Investment Milestones Before You Buy a Plot",
     excerpt: "Tracking Dholera SIR smart city investment? Use this watchlist of airport, Tata fab, utilities and corridor signals to judge a long-term plot purchase realistically.",
     read: "22 min read",
-    img: dholeraSIRInvestmentPlotsGuideImg,
+    img: dholeraSIR2027WatchlistImg,
     link: "/blog/dholera-sir-2027-investment-watchlist",
   },
   {
@@ -59,7 +61,7 @@ const BLOGS = [
     title: "What Owning Weekend Home Plots Near Ahmedabad Really Costs You Beyond the Plot Price",
     excerpt: "Planning weekend home plots near Ahmedabad? See budgets, build costs, upkeep, title checks and how to buy plots in Gujarat's gated layouts without costly surprises.",
     read: "20 min read",
-    img: weekendHomeGuideImg,
+    img: weekendHomeCostsImg,
     link: "/blog/weekend-home-plots-ahmedabad-ownership-costs",
   },
   {
