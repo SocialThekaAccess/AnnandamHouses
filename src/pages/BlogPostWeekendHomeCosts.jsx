@@ -42,7 +42,7 @@ export default function BlogPostWeekendHomeCosts() {
                 </header>
 
                 <div className="blog-post__featured-img">
-                  <img src={featuredImg} alt="Weekend Home Plots Near Ahmedabad Ownership Costs" />
+                  <img src={featuredImg} alt="Weekend Home Plots Near Ahmedabad Ownership Costs" loading="lazy" />
                 </div>
 
                 <div className="blog-post__content">

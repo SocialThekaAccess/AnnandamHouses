@@ -365,7 +365,7 @@ export default function BlogPage({ onNavigate }) {
                   onClick={(e) => { e.preventDefault(); navigate(blog.link); }}
                 >
                   <div className="blog-card__img-wrap">
-                    <img src={blog.img} alt={blog.title} className="blog-card__img" loading="eager" />
+                    <img src={blog.img} alt={blog.title} className="blog-card__img" loading="lazy" />
                   </div>
                   <div className="blog-card__body">
                     <h3 className="blog-card__title">{blog.title}</h3>
@@ -378,7 +378,7 @@ export default function BlogPage({ onNavigate }) {
                   onClick={() => navigate("/contact-us")}
                 >
                   <div className="blog-card__img-wrap">
-                    <img src={blog.img} alt={blog.title} className="blog-card__img" loading="eager" />
+                    <img src={blog.img} alt={blog.title} className="blog-card__img" loading="lazy" />
                   </div>
                   <div className="blog-card__body">
                     <h3 className="blog-card__title">{blog.title}</h3>

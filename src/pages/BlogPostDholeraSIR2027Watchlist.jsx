@@ -42,7 +42,7 @@ export default function BlogPostDholeraSIR2027Watchlist() {
                 </header>
 
                 <div className="blog-post__featured-img">
-                  <img src={featuredImg} alt="Dholera SIR Smart City Investment 2027 Watchlist" />
+                  <img src={featuredImg} alt="Dholera SIR Smart City Investment 2027 Watchlist" loading="lazy" />
                 </div>
 
                 <div className="blog-post__content">
