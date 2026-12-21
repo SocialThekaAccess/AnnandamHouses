@@ -42,6 +42,8 @@ import BlogPostDholeraSIRInvestmentPlotsGuide from "./pages/BlogPostDholeraSIRIn
 import BlogPostGatedCommunityPlotsGujarat from "./pages/BlogPostGatedCommunityPlotsGujarat";
 import BlogPostLothalDholeraCorridorConnectivity from "./pages/BlogPostLothalDholeraCorridorConnectivity";
 import BlogPostBuyPlotsGujaratCompleteGuide from "./pages/BlogPostBuyPlotsGujaratCompleteGuide";
+import BlogPostDholeraSIR2027Watchlist from "./pages/BlogPostDholeraSIR2027Watchlist";
+import BlogPostWeekendHomeCosts from "./pages/BlogPostWeekendHomeCosts";
 import DholeraBlog from "./pages/DholeraBlog";
 import DholeraAirportBlog from "./pages/DholeraAirportBlog";
 import ContactPage from "./pages/ContactPage";
@@ -126,6 +128,8 @@ function SEOUpdater() {
     "/blog/sarkhej-dholera-railway-epc-tender": "Western Railway ₹18,901.68 Crore EPC Tender: Sarkhej-Dholera Semi High-Speed Rail Line Explained | Anandam Properties",
     "/blog/weekend-home-plots-ahmedabad-guide": "Weekend Home Plots Near Ahmedabad: Your Guide to Peaceful Living",
     "/blog/plotted-development-near-ahmedabad-layout-guide": "Plotted Development Near Ahmedabad: Read a Layout Before You Buy",
+    "/blog/dholera-sir-2027-investment-watchlist": "Track 2027 Dholera SIR Smart City Investment Milestones",
+    "/blog/weekend-home-plots-ahmedabad-ownership-costs": "What Weekend Home Plots Near Ahmedabad Really Cost to Own",
     "/contact-us": "Contact Us | Anandam Properties",
     "/privacy-policy": "Privacy Policy | Anandam Properties",
     "/terms-and-conditions": "Terms and Conditions | Anandam Properties",
@@ -141,6 +145,8 @@ function SEOUpdater() {
     "/blog/sarkhej-dholera-railway-epc-tender": "Western Railway has issued an ₹18,901.68 crore EPC tender for the 109 km Sarkhej-Dholera semi-high-speed double railway line. Understand what this means for Dholera's connectivity and real estate.",
     "/blog/weekend-home-plots-ahmedabad-guide": "Looking for weekend home plots near Ahmedabad? Explore the best locations, gated community benefits, design tips and a buyer's checklist before you invest in land.",
     "/blog/plotted-development-near-ahmedabad-layout-guide": "Learn how to read a layout plan before you buy. Plotted development near Ahmedabad explained: roads, phasing, gated community rules, Dholera plots and total costs.",
+    "/blog/dholera-sir-2027-investment-watchlist": "Tracking Dholera SIR smart city investment? Use this watchlist of airport, Tata fab, utilities and corridor signals to judge a long-term plot purchase realistically.",
+    "/blog/weekend-home-plots-ahmedabad-ownership-costs": "Planning weekend home plots near Ahmedabad? See budgets, build costs, upkeep, title checks and how to buy plots in Gujarat's gated layouts without costly surprises.",
     "/contact-us": "Get in touch with Anandam Properties for premium plot investments in Gujarat.",
     "/privacy-policy": "Privacy Policy - Anandam Properties",
     "/terms-and-conditions": "Terms and Conditions - Anandam Properties",
@@ -239,6 +245,8 @@ function AppInner() {
         <Route path="/blog/gated-community-plots-gujarat-security-amenities" element={<BlogPostGatedCommunityPlotsGujarat />} />
         <Route path="/blog/lothal-dholera-corridor-connectivity-infrastructure" element={<BlogPostLothalDholeraCorridorConnectivity />} />
         <Route path="/blog/buy-plots-gujarat-complete-guide" element={<BlogPostBuyPlotsGujaratCompleteGuide />} />
+        <Route path="/blog/dholera-sir-2027-investment-watchlist" element={<BlogPostDholeraSIR2027Watchlist onNavigate={(path) => navigate(path)} />} />
+        <Route path="/blog/weekend-home-plots-ahmedabad-ownership-costs" element={<BlogPostWeekendHomeCosts onNavigate={(path) => navigate(path)} />} />
         <Route path="/blog/dholera-smart-city-plots" element={<DholeraBlog />} />
         <Route path="/blog/plots-near-dholera-international-airport" element={<DholeraAirportBlog />} />
         <Route path="/contact-us" element={<ContactPage />} />

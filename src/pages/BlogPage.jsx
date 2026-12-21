@@ -45,6 +45,24 @@ const CallNowBtn = () => {
 
 const BLOGS = [
   {
+    tag: "Investment Guide",
+    date: "December 2026",
+    title: "Your 2027 Watchlist of Dholera SIR Smart City Investment Milestones Before You Buy a Plot",
+    excerpt: "Tracking Dholera SIR smart city investment? Use this watchlist of airport, Tata fab, utilities and corridor signals to judge a long-term plot purchase realistically.",
+    read: "22 min read",
+    img: dholeraSIRInvestmentPlotsGuideImg,
+    link: "/blog/dholera-sir-2027-investment-watchlist",
+  },
+  {
+    tag: "Lifestyle & Investment",
+    date: "December 2026",
+    title: "What Owning Weekend Home Plots Near Ahmedabad Really Costs You Beyond the Plot Price",
+    excerpt: "Planning weekend home plots near Ahmedabad? See budgets, build costs, upkeep, title checks and how to buy plots in Gujarat's gated layouts without costly surprises.",
+    read: "20 min read",
+    img: weekendHomeGuideImg,
+    link: "/blog/weekend-home-plots-ahmedabad-ownership-costs",
+  },
+  {
     tag: "Legal Guide",
     date: "December 2026",
     title: "Clear Title Residential Plots Gujarat: 10 Legal Checks Every Buyer Must Make",
@@ -320,7 +338,7 @@ export default function BlogPage({ onNavigate }) {
           </div>
           <div className="blog-section-header__right">
             <div className="blog-section-header__stat">
-              <span className="blog-section-header__stat-num">23</span>
+              <span className="blog-section-header__stat-num">25</span>
               <span className="blog-section-header__stat-label">Articles</span>
             </div>
             <div className="blog-section-header__stat">
