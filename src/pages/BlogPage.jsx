@@ -29,6 +29,8 @@ import lothalDholeraCorridorConnectivityImg from "../assets/LothalDholeraCorrido
 import buyPlotsGujaratCompleteGuideImg from "../assets/BuyPlotsGujaratCompleteGuide.png";
 import dholeraSIR2027WatchlistImg from "../assets/Your 2027 Watchlist of Dholera SIR Smart City Investment Milestones Before You Buy a Plot.png";
 import weekendHomeCostsImg from "../assets/What Owning Weekend Home Plots Near Ahmedabad Really Costs You Beyond the Plot Price.png";
+import plotsNearDholeraSIRVerificationImg from "../assets/What to Verify Before Booking Any of the Plots near Dholera SIR.png";
+import longTermInvestmentPlotsGujaratImg from "../assets/How to Judge Long Term Investment Plots Gujarat Buyers Can Hold with Patience.png";
 import { useCallModal } from "../context/CallModalContext";
 
 const CallNowBtn = () => {
@@ -46,6 +48,24 @@ const CallNowBtn = () => {
 };
 
 const BLOGS = [
+  {
+    tag: "Legal Guide",
+    date: "December 2026",
+    title: "What to Verify Before Booking Any of the Plots near Dholera SIR",
+    excerpt: "Looking at plots near Dholera SIR? Verify title, NA status, zoning, RERA registration and site access with this practical buyer checklist before you pay any booking.",
+    read: "18 min read",
+    img: plotsNearDholeraSIRVerificationImg,
+    link: "/blog/plots-near-dholera-sir-verification-checklist",
+  },
+  {
+    tag: "Investment Guide",
+    date: "December 2026",
+    title: "How to Judge Long Term Investment Plots Gujarat Buyers Can Hold with Patience",
+    excerpt: "Considering long term investment plots Gujarat offers? Learn how to judge infrastructure progress, holding costs, risks and exit options before committing your savings.",
+    read: "20 min read",
+    img: longTermInvestmentPlotsGujaratImg,
+    link: "/blog/long-term-investment-plots-gujarat-patient-buyer-guide",
+  },
   {
     tag: "Investment Guide",
     date: "December 2026",
@@ -340,7 +360,7 @@ export default function BlogPage({ onNavigate }) {
           </div>
           <div className="blog-section-header__right">
             <div className="blog-section-header__stat">
-              <span className="blog-section-header__stat-num">25</span>
+              <span className="blog-section-header__stat-num">27</span>
               <span className="blog-section-header__stat-label">Articles</span>
             </div>
             <div className="blog-section-header__stat">

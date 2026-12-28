@@ -7,7 +7,7 @@
   <!-- Home -->
   <url>
     <loc>https://anandamproperties.com/</loc>
-    <lastmod>2026-09-18</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -47,7 +47,7 @@
   <!-- Blog Index -->
   <url>
     <loc>https://anandamproperties.com/blog</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -264,6 +264,22 @@
   <url>
     <loc>https://anandamproperties.com/blog/weekend-home-plots-ahmedabad-ownership-costs</loc>
     <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <!-- Blog: Plots Near Dholera SIR Verification Checklist -->
+  <url>
+    <loc>https://anandamproperties.com/blog/plots-near-dholera-sir-verification-checklist</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
+  <!-- Blog: Long Term Investment Plots Gujarat Patient Buyer Guide -->
+  <url>
+    <loc>https://anandamproperties.com/blog/long-term-investment-plots-gujarat-patient-buyer-guide</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
   </url>
